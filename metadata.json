@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Stone",
+  "description": "Curated architectural home objects, lighting, and studio hardware with real-time order tracking and store administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
